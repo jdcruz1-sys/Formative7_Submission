@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven Coffee Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<header>
+    <h1>Brew Haven Coffee Shop</h1>
+    <p>Fresh Coffee. Fresh Start.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#bootstrap">Menu</a></li>
+        <li><a href="#tailwind">Specials</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section class="hero" id="home">
+    <h2>Welcome to Brew Haven</h2>
+
+    <p>
+        Enjoy freshly brewed coffee, delicious pastries, and a relaxing atmosphere.
+        Whether you're studying, working, or catching up with friends,
+        Brew Haven is the perfect place to enjoy your day.
+    </p>
+
+    <a href="#bootstrap" class="hero-button">View Our Menu</a>
+</section>
+
+<section id="bootstrap">
+
+    <h2>Popular Drinks (Bootstrap 5)</h2>
+
+    <div class="container mt-4">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="https://images.pexels.com/photos/11150433/pexels-photo-11150433.jpeg" class="card-img-top" alt="Cappuccino">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Cappuccino</h5>
+
+                        <p class="card-text">
+                            Rich espresso topped with steamed milk and foam.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">Order Now</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="https://images.pexels.com/photos/6747870/pexels-photo-6747870.jpeg" class="card-img-top" alt="Latte">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Cafe Latte</h5>
+
+                        <p class="card-text">
+                            Smooth espresso mixed with creamy steamed milk.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">Order Now</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="https://images.pexels.com/photos/15455285/pexels-photo-15455285.jpeg" class="card-img-top" alt="Mocha">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Cafe Mocha</h5>
+
+                        <p class="card-text">
+                            Chocolate-flavored coffee topped with whipped cream.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">Order Now</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tailwind">
+
+    <h2 class="text-center text-3xl font-bold mt-5 mb-4">
+        Featured Pastries (Tailwind CSS)
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-4">
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+            <img src="https://images.pexels.com/photos/30403209/pexels-photo-30403209.jpeg" class="w-full" alt="Croissant">
+
+            <div class="p-5">
+
+                <h3 class="text-xl font-bold mb-2">
+                    Butter Croissant
+                </h3>
+
+                <p class="mb-4">
+                    Freshly baked croissant with a crispy and buttery texture.
+                </p>
+
+                <button class="bg-amber-700 text-white px-4 py-2 rounded">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+            <img src="https://images.pexels.com/photos/18485395/pexels-photo-18485395.jpeg" class="w-full" alt="Muffin">
+
+            <div class="p-5">
+
+                <h3 class="text-xl font-bold mb-2">
+                    Blueberry Muffin
+                </h3>
+
+                <p class="mb-4">
+                    Soft muffin filled with sweet blueberries.
+                </p>
+
+                <button class="bg-amber-700 text-white px-4 py-2 rounded">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+            <img src="https://images.pexels.com/photos/31799935/pexels-photo-31799935.jpeg" class="w-full" alt="Cheesecake">
+
+            <div class="p-5">
+
+                <h3 class="text-xl font-bold mb-2">
+                    Cheesecake
+                </h3>
+
+                <p class="mb-4">
+                    Creamy cheesecake served with your favorite coffee.
+                </p>
+
+                <button class="bg-amber-700 text-white px-4 py-2 rounded">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>Visit Us</h2>
+
+    <p><strong>Address:</strong> 123 Coffee Street, Manila, Philippines</p>
+
+    <p><strong>Phone:</strong> (02) 123-4567</p>
+
+    <p><strong>Email:</strong> info@example.com</p>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        © 2026 Cruz John Luis D. | Responsive Web Design
+    </p>
+
+</footer>
+
+</body>
+</html>
